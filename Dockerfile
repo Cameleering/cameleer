@@ -12,7 +12,7 @@
 # Runtime: non-root (65532), no shell, works with a read-only root filesystem; logs go to
 # stdout; SIGTERM stops routes gracefully.
 
-FROM --platform=$BUILDPLATFORM rust:1.100.0-slim-bookworm@sha256:7c7d4eb4d05b7781187a327809466cfddf29753f6defdc3d19a0e291951b7a37 AS build
+FROM --platform=$BUILDPLATFORM rust:1.100.1-slim-bookworm@sha256:e7e97f5b70b6b2ddad4aa07a235d2cf56863618ea254483aebf9e93fbac6f3bc AS build
 ARG TARGETARCH
 ARG BUILDARCH
 # the target's standard library and, when cross-compiling, its linker and glibc (signed Debian
