@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-11",
+  "repo": {
+    "forks": 1,
+    "open_issues": 17,
+    "stars": 6,
+    "watchers": 0
+  },
+  "views": {
+    "count": 189,
+    "uniques": 69,
+    "views": [
+      {
+        "timestamp": "2026-11-26T00:00:00Z",
+        "count": 37,
+        "uniques": 10
+      },
+      {
+        "timestamp": "2026-11-27T00:00:00Z",
+        "count": 17,
+        "uniques": 15
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 8,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-11-29T00:00:00Z",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "timestamp": "2026-11-30T00:00:00Z",
+        "count": 5,
+        "uniques": 3
+      },
+      {
+        "timestamp": "2026-12-01T00:00:00Z",
+        "count": 11,
+        "uniques": 10
+      },
+      {
+        "timestamp": "2026-12-02T00:00:00Z",
+        "count": 34,
+        "uniques": 6
+      },
+      {
+        "timestamp": "2026-12-03T00:00:00Z",
+        "count": 7,
+        "uniques": 6
+      },
+      {
+        "timestamp": "2026-12-04T00:00:00Z",
+        "count": 13,
+        "uniques": 4
+      },
+      {
+        "timestamp": "2026-12-05T00:00:00Z",
+        "count": 12,
+        "uniques": 1
+      },
+      {
+        "timestamp": "2026-12-06T00:00:00Z",
+        "count": 24,
+        "uniques": 5
+      },
+      {
+        "timestamp": "2026-12-07T00:00:00Z",
+        "count": 4,
+        "uniques": 2
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00Z",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00Z",
+        "count": 8,
+        "uniques": 5
+      }
+    ]
+  },
+  "clones": {
+    "count": 942,
+    "uniques": 214,
+    "clones": [
+      {
+        "timestamp": "2026-11-26T00:00:00Z",
+        "count": 123,
+        "uniques": 42
+      },
+      {
+        "timestamp": "2026-11-27T00:00:00Z",
+        "count": 214,
+        "uniques": 22
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 382,
+        "uniques": 32
+      },
+      {
+        "timestamp": "2026-11-29T00:00:00Z",
+        "count": 29,
+        "uniques": 18
+      },
+      {
+        "timestamp": "2026-11-30T00:00:00Z",
+        "count": 8,
+        "uniques": 7
+      },
+      {
+        "timestamp": "2026-12-01T00:00:00Z",
+        "count": 32,
+        "uniques": 20
+      },
+      {
+        "timestamp": "2026-12-02T00:00:00Z",
+        "count": 7,
+        "uniques": 7
+      },
+      {
+        "timestamp": "2026-12-03T00:00:00Z",
+        "count": 20,
+        "uniques": 12
+      },
+      {
+        "timestamp": "2026-12-04T00:00:00Z",
+        "count": 18,
+        "uniques": 15
+      },
+      {
+        "timestamp": "2026-12-05T00:00:00Z",
+        "count": 12,
+        "uniques": 10
+      },
+      {
+        "timestamp": "2026-12-06T00:00:00Z",
+        "count": 18,
+        "uniques": 12
+      },
+      {
+        "timestamp": "2026-12-07T00:00:00Z",
+        "count": 11,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-12-08T00:00:00Z",
+        "count": 40,
+        "uniques": 22
+      },
+      {
+        "timestamp": "2026-12-09T00:00:00Z",
+        "count": 28,
+        "uniques": 14
+      }
+    ]
+  },
+  "referrers": [
+    {
+      "referrer": "github.com",
+      "count": 16,
+      "uniques": 8
+    },
+    {
+      "referrer": "linkedin.com",
+      "count": 14,
+      "uniques": 7
+    },
+    {
+      "referrer": "Google",
+      "count": 11,
+      "uniques": 7
+    },
+    {
+      "referrer": "cameleer.ing",
+      "count": 7,
+      "uniques": 3
+    },
+    {
+      "referrer": "com.linkedin.android",
+      "count": 4,
+      "uniques": 4
+    },
+    {
+      "referrer": "Bing",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "referrer": "DuckDuckGo",
+      "count": 2,
+      "uniques": 1
+    }
+  ],
+  "paths": [
+    {
+      "path": "/Cameleering/cameleer",
+      "title": "Overview",
+      "count": 20,
+      "uniques": 14
+    },
+    {
+      "path": "/cameleering/cameleer",
+      "title": "Overview",
+      "count": 20,
+      "uniques": 12
+    },
+    {
+      "path": "/Cameleering/cameleer/commits/main",
+      "title": "/commits/main",
+      "count": 18,
+      "uniques": 2
+    },
+    {
+      "path": "/Cameleering/cameleer/issues",
+      "title": "/issues",
+      "count": 8,
+      "uniques": 3
+    },
+    {
+      "path": "/Cameleering/cameleer/pulls",
+      "title": "/pulls",
+      "count": 4,
+      "uniques": 4
+    },
+    {
+      "path": "/Cameleering/cameleer/tree/main/crates",
+      "title": "/tree/main/crates",
+      "count": 4,
+      "uniques": 4
+    },
+    {
+      "path": "/Cameleering/cameleer/blob/main/docs/guides/tls-and-security.md",
+      "title": "/blob/main/docs/guides/tls-and-security.md",
+      "count": 4,
+      "uniques": 1
+    },
+    {
+      "path": "/Cameleering/cameleer/blob/main/docs/components/http.md",
+      "title": "/blob/main/docs/components/http.md",
+      "count": 3,
+      "uniques": 2
+    },
+    {
+      "path": "/Cameleering/cameleer/blob/main/docs/components/xslt.md",
+      "title": "/blob/main/docs/components/xslt.md",
+      "count": 2,
+      "uniques": 2
+    },
+    {
+      "path": "/Cameleering/cameleer/branches",
+      "title": "/branches",
+      "count": 2,
+      "uniques": 2
+    }
+  ],
+  "crates_io": {
+    "crate": "cameleer-main",
+    "downloads": 139,
+    "recent_downloads": 139,
+    "max_version": "0.8.0"
+  },
+  "docker_hub": {
+    "pull_count": 2077,
+    "star_count": 0
+  }
+}
